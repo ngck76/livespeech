@@ -1,0 +1,8 @@
+{
+  "appId": "com.polyvoice.live",
+  "appName": "PolyVoice Live",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
